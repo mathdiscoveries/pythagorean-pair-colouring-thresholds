@@ -1,0 +1,60 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0001
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0033
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0065
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0097
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0129
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0161
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0193
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0225
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0257
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0289
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0321
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0353
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0385
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0417
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0449
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0481
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0513
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0545
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0577
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0609
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0641
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0673
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0705
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0737
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0769
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0801
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0833
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0865
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0897
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0929
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0961
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares0993
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1025
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1057
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1089
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1121
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1153
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1185
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1217
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1249
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1281
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1313
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1345
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1377
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1409
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1441
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1473
+public import PythagoreanPairColouringThresholds.Boundary.LegSquares1505
+public section
+set_option autoImplicit false
+namespace LegMask
+theorem allLegSquares : BoundaryMask.Covers squareMember 1 1526 :=
+  (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join LegSquares0001 (BoundaryMask.join LegSquares0033 LegSquares0065)) (BoundaryMask.join LegSquares0097 (BoundaryMask.join LegSquares0129 LegSquares0161))) (BoundaryMask.join (BoundaryMask.join LegSquares0193 (BoundaryMask.join LegSquares0225 LegSquares0257)) (BoundaryMask.join LegSquares0289 (BoundaryMask.join LegSquares0321 LegSquares0353)))) (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join LegSquares0385 (BoundaryMask.join LegSquares0417 LegSquares0449)) (BoundaryMask.join LegSquares0481 (BoundaryMask.join LegSquares0513 LegSquares0545))) (BoundaryMask.join (BoundaryMask.join LegSquares0577 (BoundaryMask.join LegSquares0609 LegSquares0641)) (BoundaryMask.join LegSquares0673 (BoundaryMask.join LegSquares0705 LegSquares0737))))) (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join LegSquares0769 (BoundaryMask.join LegSquares0801 LegSquares0833)) (BoundaryMask.join LegSquares0865 (BoundaryMask.join LegSquares0897 LegSquares0929))) (BoundaryMask.join (BoundaryMask.join LegSquares0961 (BoundaryMask.join LegSquares0993 LegSquares1025)) (BoundaryMask.join LegSquares1057 (BoundaryMask.join LegSquares1089 LegSquares1121)))) (BoundaryMask.join (BoundaryMask.join (BoundaryMask.join LegSquares1153 (BoundaryMask.join LegSquares1185 LegSquares1217)) (BoundaryMask.join LegSquares1249 (BoundaryMask.join LegSquares1281 LegSquares1313))) (BoundaryMask.join (BoundaryMask.join LegSquares1345 (BoundaryMask.join LegSquares1377 LegSquares1409)) (BoundaryMask.join LegSquares1441 (BoundaryMask.join LegSquares1473 LegSquares1505))))))
+end LegMask

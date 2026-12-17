@@ -1,0 +1,201 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Pythagorean Pair Colouring Thresholds"
+  description: "Lean 4 + Mathlib formalization of finite colouring thresholds, lower bounds, monotonicity, and mod-4 scaling for Pythagorean-pair graphs (N_1 = 4, N_2 = 5, N_3 = 105, N_4 = 510, 11-vertex 3-uncolourable vertex-critical obstruction, 154-vertex 4-uncolourable core) and leg-pair graphs (M_1 = 4, M_2 = 40, M_3 = 1080, 5-cycle witness in L_40, 99-vertex 3-uncolourable core, 4-colourability of L_m for m <= 10000, mod-4 independent set, lifting L_M to L_{4M+3}, and M_{k+1} >= 4 M_k): 17 compared declarations (11 main theorems, 1 closed 5-cycle arithmetic witness, 5 supporting lemmas) across 26,919 audited declarations (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/pythagorean-pair-colouring-thresholds"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05C15", "05D10", "11D09"]
+
+sources:
+  - title: "Pythagorean Pair Colouring Thresholds"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/pythagorean-pair-colouring-thresholds"
+    type: paper
+    location: "https://mathdiscoveries.org/results/pythagorean-pair-colouring-thresholds"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Partition regularity of Pythagorean pairs"
+    authors:
+      - "N. Frantzikinakis"
+      - "O. Klurman"
+      - "J. Moreira"
+    id: "https://doi.org/10.1017/fmp.2024.27"
+    type: paper
+    location: "Forum of Mathematics, Pi 13 (2025), e5; arXiv:2309.10636v5"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source establishing partition regularity of distinct leg pairs and leg-hypotenuse pairs (Theorem 1.1) and the multiplicative density statement (Theorem 1.2), proving finiteness of all thresholds N_k and M_k without computing finite thresholds."
+  - title: "Solving and Verifying the Boolean Pythagorean Triples Problem via Cube-and-Conquer"
+    authors:
+      - "M. J. H. Heule"
+      - "O. Kullmann"
+      - "V. W. Marek"
+    id: "https://doi.org/10.1007/978-3-319-40970-2_15"
+    type: book
+    location: "in Theory and Applications of Satisfiability Testing—SAT 2016, Lecture Notes in Computer Science, vol. 9710, Springer (2016), 228–245"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Sections 1, 6: Theorem 1 establishes the 2-colour 3-uniform Pythagorean triple threshold Ptn(2)=7825 via Cube-and-Conquer and a nearly 200-terabyte DRAT proof (68-gigabyte compressed certificate)."
+  - title: "Quantitative lower bound for Pythagorean pairs in boxes of prime powers"
+    authors:
+      - "R. Xiao"
+    id: "https://arxiv.org/abs/2610.20311"
+    type: paper
+    location: "preprint, arXiv:2610.20311v1 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source establishing a quantitative lower bound on leg-pair-free subsets of multiplicative prime-power boxes (Theorem 1.1) and contrasting it with the odd-number parity barrier refined here modulo 4."
+  - title: "Efficient Certified RAT Verification"
+    authors:
+      - "L. Cruz-Filipe"
+      - "M. J. H. Heule"
+      - "W. A. Hunt Jr."
+      - "M. Kaufmann"
+      - "P. Schneider-Kamp"
+    id: "https://doi.org/10.1007/978-3-319-63046-5_14"
+    type: book
+    location: "in Automated Deduction—CADE 26, Lecture Notes in Computer Science, vol. 10395, Springer (2017), 220–236"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Sections 4, 6: introduces the Linear RAT (LRAT) clausal proof format, `drat-trim -L` emission of clause-ID hints from DRAT proofs, and certified LRAT verification in Coq and ACL2."
+  - title: "Pythagorean Graphs"
+    authors:
+      - "A. D. AtLee"
+    id: "https://demonstrations.wolfram.com/PythagoreanGraphs/"
+    type: other
+    location: "Wolfram Demonstrations Project (2011)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (primary demonstration summary/metadata verified). Interactive visualization of integer graphs connecting any two sides or the two legs of a Pythagorean triple without computing finite chromatic thresholds."
+  - title: "On colorings of Pythagorean triples within colorings of the positive integers"
+    authors:
+      - "J. Cooper"
+      - "M. Filaseta"
+      - "J. Harrington"
+      - "D. White"
+    id: "https://zbmath.org/6411910"
+    type: paper
+    location: "J. Combin. Number Theory 6(1) (2014), 1–16; Zbl 1374.11033"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (abstract/zbMATH record verified; no numbered statement cited). Contextual attribution for finite Pythagorean-triple colourings on {1, ..., n} under the capped hypotenuse convention c <= n."
+  - title: "Formally Verifying the Solution to the Boolean Pythagorean Triples Problem"
+    authors:
+      - "L. Cruz-Filipe"
+      - "J. Marques-Silva"
+      - "P. Schneider-Kamp"
+    id: "https://doi.org/10.1007/s10817-018-9490-4"
+    type: paper
+    location: "Journal of Automated Reasoning 63(3) (2019), 695–722; Zbl 1468.68318"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (Crossref/zbMATH bibliographic record verified; no numbered statement cited). Formal verification in Coq of the Boolean Pythagorean triples SAT refutation."
+  - title: "Pythagorean pairs in boxes of prime powers"
+    authors:
+      - "R. Xiao"
+    id: "https://arxiv.org/abs/2610.11965"
+    type: paper
+    location: "preprint, arXiv:2610.11965v2 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv record and abstract verified; no numbered internal statement cited). Companion upper bound f(N) << N^N (log log N)^(-1/1296) on leg-pair-free subsets of multiplicative prime-power boxes."
+  - title: "Partition regularity of generalized Pythagorean pairs"
+    authors:
+      - "N. Frantzikinakis"
+      - "O. Klurman"
+      - "J. Moreira"
+    id: "https://arxiv.org/abs/2407.08360"
+    type: paper
+    location: "preprint, arXiv:2407.08360v3 (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv record and abstract verified; no numbered internal statement cited). Extends infinitary partition regularity to generalized homogeneous quadratic equations a x^2 + b y^2 = c z^2."
+  - title: "Coloring so that no Pythagorean Triple is Monochromatic"
+    authors:
+      - "J. Cooper"
+      - "R. Overstreet"
+    id: "https://arxiv.org/abs/1505.02222"
+    type: paper
+    location: "preprint, arXiv:1505.02222v1 (2015)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv record and abstract verified; no numbered internal statement cited). Computational SAT study finding a 2-colouring of {1, ..., 7664} avoiding monochromatic Pythagorean triples."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization covering 17 compared declarations (11 main theorems, 1 closed 5-cycle arithmetic witness, and 5 supporting lemmas) across 26,919 audited declarations in Verify.lean and Verify/Part2..Part3.lean (N_1..N_4 = 4, 5, 105, 510; M_1..M_3 = 4, 40, 1080; proper 4-colourability of L_m for all m <= 10000; 11-vertex vertex-critical 4-chromatic obstruction; 5-cycle in L_40; 154-vertex and 99-vertex uncolourable cores; page monotonicity and positive-threshold boundary characterization; mod-4 leg-edge divisibility, colouring lift L_M -> L_{4M+3}, and scaling M_{k+1} >= 4 M_k; zero sorry, zero native_decide, standard axioms only). Exact thresholds N_k (k >= 5) and M_k (k >= 4) remain open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification has not yet been run and happens only in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via PythagoreanPairColouringThresholds/Verify.lean (with Verify/Part2.lean and Verify/Part3.lean; 26,919 audited declarations, zero sorry, zero native_decide, standard axioms only) and PythagoreanPairColouringThresholds/Sanity.lean (44 tests). An automated statement-fidelity assessment mapped all 17 compared Lean theorem statements against their informal mathematical statements, domain/quantifier signoffs, and footgun checks (internal auditor session entries and raw verdicts are omitted from this archive). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "PythagoreanPairColouringThresholds"
+  theorems:
+    - name: "pair_two"
+      informal: "Formalized theorem `pair_two` (: Threshold pairEdge 2 5)."
+    - name: "pair_three"
+      informal: "Formalized theorem `pair_three` (: Threshold pairEdge 3 105)."
+    - name: "pair_four"
+      informal: "Formalized theorem `pair_four` (: Threshold pairEdge 4 510)."
+    - name: "leg_two"
+      informal: "Formalized theorem `leg_two` (: Threshold legEdge 2 40)."
+    - name: "leg_three"
+      informal: "Formalized theorem `leg_three` (: Threshold legEdge 3 1080)."
+    - name: "obstruction_critical"
+      informal: "Formalized theorem `obstruction_critical` (: edgeCount pairEdge obstruction = 20 ∧ ¬ Colourable pairEdge obstruction 3 ∧ ∀ v ∈ obstruction, Colourable pairEdge (obstruction.erase v) 3)."
+    - name: "leg_five_cycle"
+      informal: "Formalized theorem `leg_five_cycle` (: [9, 12, 16, 30, 40].Nodup ∧ (∀ v ∈ [9, 12, 16, 30, 40], v ∈ page 40) ∧ legStep 9 12 15 ∧ legStep 12 16 20 ∧ legStep 16 30 34 ∧ legStep 30 40 50 ∧ legStep 40 9 41)."
+    - name: "pair_core_four"
+      informal: "Formalized theorem `pair_core_four` (: ¬ Colourable pairEdge pairCore 4)."
+    - name: "leg_core_three"
+      informal: "Formalized theorem `leg_core_three` (: ¬ Colourable legEdge legCore 3)."
+    - name: "pair_one"
+      informal: "Exact 1-colour Pythagorean-pair threshold N_1 = 4 (`Threshold pairEdge 1 4`)."
+    - name: "leg_one"
+      informal: "Exact 1-colour leg-pair threshold M_1 = 4 (`Threshold legEdge 1 4`)."
+    - name: "leg_four_up_to_10000"
+      informal: "Proper 4-colourability of every leg-pair graph L_m for m <= 10000 (`∀ m ≤ 10000, Colourable legEdge (page m) 4`)."
+    - name: "legEdge_div_four_or"
+      informal: "Every leg-pair edge {x, y} has at least one endpoint divisible by 4 (`∀ x y : ℕ, legEdge x y = true → 4 ∣ x ∨ 4 ∣ y`)."
+    - name: "leg_colourable_lift_four"
+      informal: "Lifting a proper k-colouring of L_M to a proper (k + 1)-colouring of L_{4M+3} (`Colourable legEdge (page M) k → Colourable legEdge (page (4 * M + 3)) (k + 1)`)."
+    - name: "colourable_page_mono"
+      informal: "Page monotonicity of proper k-colourability (`Colourable edge (page n) k → m ≤ n → Colourable edge (page m) k`)."
+    - name: "threshold_succ_iff"
+      informal: "Boundary characterization of a positive threshold n + 1 (`Threshold edge k (n + 1) ↔ Colourable edge (page n) k ∧ ¬ Colourable edge (page (n + 1)) k`)."
+    - name: "leg_threshold_scaling_four"
+      informal: "Exponential leg-pair threshold scaling M_{k+1} >= 4 M_k (`Threshold legEdge k a → Threshold legEdge (k + 1) b → 4 * a ≤ b`)."

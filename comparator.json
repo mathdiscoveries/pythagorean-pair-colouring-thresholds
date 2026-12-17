@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PythagoreanPairColouringThresholds.pair_two",
+    "PythagoreanPairColouringThresholds.pair_three",
+    "PythagoreanPairColouringThresholds.pair_four",
+    "PythagoreanPairColouringThresholds.leg_two",
+    "PythagoreanPairColouringThresholds.leg_three",
+    "PythagoreanPairColouringThresholds.obstruction_critical",
+    "PythagoreanPairColouringThresholds.leg_five_cycle",
+    "PythagoreanPairColouringThresholds.pair_core_four",
+    "PythagoreanPairColouringThresholds.leg_core_three",
+    "PythagoreanPairColouringThresholds.pair_one",
+    "PythagoreanPairColouringThresholds.leg_one",
+    "PythagoreanPairColouringThresholds.leg_four_up_to_10000",
+    "PythagoreanPairColouringThresholds.legEdge_div_four_or",
+    "PythagoreanPairColouringThresholds.leg_colourable_lift_four",
+    "PythagoreanPairColouringThresholds.colourable_page_mono",
+    "PythagoreanPairColouringThresholds.threshold_succ_iff",
+    "PythagoreanPairColouringThresholds.leg_threshold_scaling_four"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

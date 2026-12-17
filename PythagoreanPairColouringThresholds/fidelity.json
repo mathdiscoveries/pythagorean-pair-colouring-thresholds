@@ -1,0 +1,208 @@
+{
+  "schema_version": 2,
+  "target": "PythagoreanPairColouringThresholds",
+  "spec_module": "Challenge",
+  "sources_sha256": "b2e562ef779ba7965b446e71159ff254df6331f2e272d534163a539e307b2e36",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "claim_id": "T0_pair",
+      "informal_statement": "`N_1 = 4`: every page `P_m` with `m < 4` admits a proper 1-colouring, and `P_4` admits no proper 1-colouring (`Threshold pairEdge 1 4`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.pair_one",
+      "lean_statement_sha256": "573fcca925598173c8d02106c2e6825d8b107276f2a6059d6b9c2393062de114",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold pairEdge 1 4. Threshold matches the informal claim ledger definition word for word (every page m < 4 is colourable and page 4 is not). pairEdge says x and y are two sides of an integer right triangle whose third side is unrestricted."
+    },
+    {
+      "claim_id": "T1",
+      "informal_statement": "`N_2 = 5`: every page `P_m` with `m < 5` admits a proper 2-colouring, and `P_5` admits no proper 2-colouring (`Threshold pairEdge 2 5`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.pair_two",
+      "lean_statement_sha256": "f50ab1aea19ceead900fa0b8a8797c606fddec6e038fc9c0ea7a77745b46dbc1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold pairEdge 2 5, which matches N_2 = 5 under the informal claim ledger definition of Threshold."
+    },
+    {
+      "claim_id": "T2",
+      "informal_statement": "`N_3 = 105`: every page `P_m` with `m < 105` admits a proper 3-colouring, and `P_105` admits no proper 3-colouring (`Threshold pairEdge 3 105`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.pair_three",
+      "lean_statement_sha256": "6f2b38270eb40e7234bb547bd428e4b1fe52cfd3e26be9b9ebb0029044000b84",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold pairEdge 3 105, which matches N_3 = 105."
+    },
+    {
+      "claim_id": "T3",
+      "informal_statement": "`N_4 = 510`: every page `P_m` with `m < 510` admits a proper 4-colouring, and `P_510` admits no proper 4-colouring (`Threshold pairEdge 4 510`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.pair_four",
+      "lean_statement_sha256": "7fc7a0a32e31471e2ab39833f9ee5ce499c6f5a9724e63679cec64176d7ba970",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold pairEdge 4 510, which matches N_4 = 510. I checked the statement in Challenge.lean and the kernel packet. The proof module is not in this bundle; the comparator covers it, this audit does not."
+    },
+    {
+      "claim_id": "T0_leg",
+      "informal_statement": "`M_1 = 4`: every page `L_m` with `m < 4` admits a proper 1-colouring, and `L_4` admits no proper 1-colouring (`Threshold legEdge 1 4`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_one",
+      "lean_statement_sha256": "e8e82389de69e5a4c5d7f2a3627777cd7a86515de1aef9cb26f7eff8eb75aab1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold legEdge 1 4, which matches M_1 = 4. legEdge means x and y are distinct positive legs with x^2+y^2 a perfect square; the hypotenuse is unrestricted."
+    },
+    {
+      "claim_id": "T4",
+      "informal_statement": "`M_2 = 40`: every page `L_m` with `m < 40` admits a proper 2-colouring, and `L_40` admits no proper 2-colouring (`Threshold legEdge 2 40`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_two",
+      "lean_statement_sha256": "6f56bc46eb4fcf499053a157fa825d1c22756f72c86621dddc182457292bd370",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold legEdge 2 40, which matches M_2 = 40."
+    },
+    {
+      "claim_id": "T5",
+      "informal_statement": "`M_3 = 1080`: every page `L_m` with `m < 1080` admits a proper 3-colouring, and `L_1080` admits no proper 3-colouring (`Threshold legEdge 3 1080`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_three",
+      "lean_statement_sha256": "86e587b389b3daa2158cb50229939f442cd431c7e9eece998ab74d711b137e5e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is literally Threshold legEdge 3 1080, which matches M_3 = 1080."
+    },
+    {
+      "claim_id": "L4",
+      "informal_statement": "For every `m <= 10000`, the leg-pair graph `L_m` admits a proper 4-colouring (`∀ m ≤ 10000, Colourable legEdge (page m) 4`), proving `M_4 > 10000` whenever finite.",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_four_up_to_10000",
+      "lean_statement_sha256": "a33aa902acb87a938f043715e20cc1e865d36964b612922caa5d5fe89230a866",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.leg_four_up_to_10000_nonvacuous",
+      "justification": "The statement quantifies over every m <= 10000 (inclusive), exactly as claimed. The gloss \"M_4 > 10000 whenever finite\" follows at once, because a threshold page is uncolourable. It is not a separate assertion, and the theorem does not claim that M_4 exists."
+    },
+    {
+      "claim_id": "O1",
+      "informal_statement": "For `S = {16, 20, 25, 36, 48, 60, 63, 65, 80, 84, 105}` (`obstruction`), `P[S]` has exactly 20 unordered edges (`edgeCount pairEdge obstruction = 20`), has no proper 3-colouring (`¬ Colourable pairEdge obstruction 3`), and for every `v in S`, `P[S \\ {v}]` admits a proper 3-colouring (`∀ v ∈ obstruction, Colourable pairEdge (obstruction.erase v) 3`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.obstruction_critical",
+      "lean_statement_sha256": "e7d048b4cb1a0b33fbea26cdf136990b7da4d62fb620309efab98414e940b923",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "All three conjuncts match the claim. edgeCount counts pairs with x < y, so 20 is the number of unordered edges (calibrated by unordered_triangle and triangle_count_not_doubled). The set is not 3-colourable, and deleting any single vertex (Finset.erase) leaves a 3-colourable set. The obstruction list is token-for-token identical to the set S in the informal claim ledger."
+    },
+    {
+      "claim_id": "O2",
+      "informal_statement": "The list `[9, 12, 16, 30, 40]` has no duplicates, lies inside `page 40`, and `(9, 12)`, `(12, 16)`, `(16, 30)`, `(30, 40)`, `(40, 9)` are leg pairs with hypotenuses `15, 20, 34, 50, 41` respectively (`legStep`), forming a 5-cycle in `L_40`.",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_five_cycle",
+      "lean_statement_sha256": "33924638956555d005e74e817861053686a0491da0be450d44b3f989813e4f3b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "Nodup, membership in page 40, and the five legStep facts, including the wrap-around pair (40, 9), with hypotenuses 15, 20, 34, 50 and 41 exactly as listed. Five distinct vertices joined in order form the claimed 5-cycle."
+    },
+    {
+      "claim_id": "C1",
+      "informal_statement": "The induced Pythagorean-pair graph `P[K_154]` on the 154 vertices `pairCore` listed below has no proper 4-colouring (`¬ Colourable pairEdge pairCore 4`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.pair_core_four",
+      "lean_statement_sha256": "b85703d2dcec7b3540b67efde2622d52cfb5a292f4a267556eff5e0123b5e2d2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is not Colourable pairEdge pairCore 4. The pairCore list is token-for-token identical to K_154 in the informal claim ledger distinct entries in ascending order from 32 to 510, with the card checked by Sanity.core_sizes. Minimality is not claimed, consistent with the scope section."
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "The induced leg-pair graph `L[K_99]` on the 99 vertices `legCore` listed below has no proper 3-colouring (`¬ Colourable legEdge legCore 3`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_core_three",
+      "lean_statement_sha256": "ca08ec0d0241192df57c7423a3955d9b0565d6fd6faf8e5bbd5d317ebae68b98",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "justification": "The statement is not Colourable legEdge legCore 3. The legCore list is token-for-token identical to K_99 in the informal claim ledger distinct entries in ascending order from 95 to 1080, with the card checked by Sanity.core_sizes. Minimality is not claimed."
+    },
+    {
+      "claim_id": "S1",
+      "informal_statement": "Every leg-pair edge `{x, y}` has at least one endpoint divisible by 4 (`∀ x y : ℕ, legEdge x y = true → 4 ∣ x ∨ 4 ∣ y`), equivalently `{n ∈ ℕ_{>0} | ¬ (4 ∣ n)}` is an independent set in the leg-pair graph.",
+      "lean_theorem": "PythagoreanPairColouringThresholds.legEdge_div_four_or",
+      "lean_statement_sha256": "db1244a260487b2f6dbd6e14e6cf2a57610e7e45d62364e8849d8775844dd250",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.legEdge_div_four_or_nonvacuous",
+      "justification": "The theorem quantifies over all naturals x and y, and its only hypothesis is legEdge x y = true. The consequent, 4 | x or 4 | y with an inclusive or, is exactly the claim. The independent-set reformulation is the contrapositive (legEdge has no loops and is false at 0). The planted mutants show that 4 cannot be raised to 8 and that the property fails for pairEdge, via (3, 5)."
+    },
+    {
+      "claim_id": "S2",
+      "informal_statement": "For every `k, M : ℕ`, if `L_M` admits a proper `k`-colouring (`Colourable legEdge (page M) k`), then `L_{4M+3}` admits a proper `(k + 1)`-colouring (`Colourable legEdge (page (4 * M + 3)) (k + 1)`), obtained by giving multiples of 4 the colour of `n / 4` and all non-multiples of 4 a fresh colour.",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_colourable_lift_four",
+      "lean_statement_sha256": "1456024679139c42eb9ace5ae517c9c2e2059d7e748228b8cf3bb4e6af9a1a36",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.leg_colourable_lift_four_nonvacuous",
+      "justification": "The theorem quantifies over k and M with no hidden side condition. The hypothesis is about page M with k colours and the consequent about page (4*M+3) with k+1 colours, exactly as claimed. The construction sentence in the informal claim ledger describes the proof, which uses that construction; it is not part of the statement. When k = 0 the hypothesis forces M = 0, and the consequent is true."
+    },
+    {
+      "claim_id": "S3",
+      "informal_statement": "Page monotonicity: for any edge predicate `edge : ℕ → ℕ → Bool` and any `k, m, n : ℕ`, if `page n` admits a proper `k`-colouring and `m ≤ n`, then `page m` admits a proper `k`-colouring.",
+      "lean_theorem": "PythagoreanPairColouringThresholds.colourable_page_mono",
+      "lean_statement_sha256": "696e2809f5ffcf23337b0258ea8eacb8a8a533bd0bd34f637c84c1ef411dacb3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.colourable_page_mono_nonvacuous",
+      "justification": "The theorem quantifies over an arbitrary edge : N -> N -> Bool and over k, m, n. The hypotheses are Colourable edge (page n) k and m <= n (non-strict), and the consequent is Colourable edge (page m) k. This matches the claim exactly."
+    },
+    {
+      "claim_id": "S4",
+      "informal_statement": "Boundary characterization of positive thresholds: for any edge predicate `edge : ℕ → ℕ → Bool` and any `k, n : ℕ`, `Threshold edge k (n + 1)` holds if and only if `page n` admits a proper `k`-colouring and `page (n + 1)` does not (`Threshold edge k (n + 1) ↔ Colourable edge (page n) k ∧ ¬ Colourable edge (page (n + 1)) k`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.threshold_succ_iff",
+      "lean_statement_sha256": "22e921839cefc57c5897184efef1fda0f06945a851704b5115cfe66d20e8b2b5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.threshold_succ_iff_nonvacuous",
+      "justification": "The theorem quantifies over an arbitrary edge and over k and n. It is a biconditional about positive thresholds n + 1 only, exactly as claimed. Threshold 0 is not covered, and Threshold _ k 0 is unsatisfiable in any case because page 0 is empty."
+    },
+    {
+      "claim_id": "S5",
+      "informal_statement": "Exponential leg-pair threshold scaling: for all `k, a, b : ℕ`, if `Threshold legEdge k a` and `Threshold legEdge (k + 1) b`, then `4 * a ≤ b` (so whenever consecutive thresholds `M_k` and `M_{k+1}` exist, `M_{k+1} ≥ 4 M_k`).",
+      "lean_theorem": "PythagoreanPairColouringThresholds.leg_threshold_scaling_four",
+      "lean_statement_sha256": "f51ce8d58ffeb55a489c6aca2ec3826d787d54ca8350a4e7a898b6ed08c73013",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "PythagoreanPairColouringThresholds.Sanity.leg_threshold_scaling_four_nonvacuous",
+      "justification": "The theorem quantifies over k, a, b, takes two Threshold hypotheses and derives 4 * a <= b. It is purely conditional and does not assert that any threshold exists, matching \"whenever consecutive thresholds exist, M_{k+1} >= 4 M_k\". The case a = 0 is vacuous (Threshold _ k 0 is unsatisfiable) and the proof closes it with 0 <= b. The case k = 0 is covered and consistent (M_0 = 1, and 4 <= M_1 = 4). The hypotheses are jointly satisfiable at (1, 4, 40), via leg_one and leg_two."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "PythagoreanPairColouringThresholds.pairEdge",
+      "justification": "max x y ^ 2 - min x y ^ 2 never truncates, because max >= min. Under the guard 0 < x, 0 < y, x != y, the true difference is at least 3, so square(...) tests a genuine positive leg. When the guard fails, && makes the edge false whatever the difference is. Not blocking.",
+      "blocking": false
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "PythagoreanPairColouringThresholds.square",
+      "justification": "Nat.sqrt is the floor square root, total and correct on all of N, so Nat.sqrt n ^ 2 = n holds exactly for perfect squares. Its only edge value, square 0 = true, is unreachable from legEdge and pairEdge, whose arguments are at least 2 and at least 3 respectively under the guard. Sanity.square_yes and Sanity.nonsquare calibrate it. Not blocking.",
+      "blocking": false
+    }
+  ],
+  "external_hypotheses": [],
+  "open_problems": [],
+  "scope": {
+    "summary": "All 17 compared theorem statements in Challenge.lean (12 threshold, obstruction and core statements, plus the 5 ModFourScaling statements S1-S5) and all 11 definitions are faithful (exact) renderings of the informal claim ledger, so 17 of 17 count as Lean. Exact values of N_k (k >= 5) and M_k (k >= 4) are not claimed, and minimality is claimed only for the 11-vertex obstruction.",
+    "disclosures": [
+      "This audit checks statement fidelity only. No Lean build, proof replay, SAT run, enumeration or arithmetic replay of any theorem was performed.",
+      "The proof modules for pair_four (T3) and pair_core_four (C1), and the certificate and row modules (PairFour, PairCoreReduction, CoreCertificates, CertificateChecks, Obstruction, PairBoundary, ColourBoundaries, LegCore, LegFour.Rows, BoundaryMask, Verify), are not in the audit bundle. Their statements were checked against Challenge.lean and the kernel-extracted packet; checking that Challenge and Solution agree is left to the comparator.",
+      "For the other 15 theorems, the statement text in Challenge.lean equals the statement in the bundled proof file after whitespace normalisation.",
+      "packet_sha256 equals the SHA-256 of fidelity-packet.json rewritten as canonical compact JSON (sorted keys, separators \",\" and \":\", non-ASCII characters kept), not of the pretty-printed file bytes. The packet content is therefore the content that was hashed.",
+      "sources_sha256 (over 1126 source files) was copied from p2-inputs.json and not recomputed, because the sources are not in the bundle.",
+      "The README and formalization.yaml figure of 26,919 audited declarations was not checked, because Verify.lean is not in the bundle. The 44 test declarations in Sanity.lean were counted.",
+      "The six witness_map entries are hypothesis-satisfiability witnesses. The one for threshold_succ_iff is a binder-inhabitation check only, because that theorem has no hypothesis binders. The eleven theorems with empty witness_map entries are closed statements with no binders, except obstruction_critical, whose inner v ranges over a nonempty explicit set."
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "a036615071b4f68365dce0ac0516232b4d86bb0d5192a0ca00306fb14b3afeeb",
+      "source_lines": 38,
+      "reader_sha256": "9e2b34860d48428899315a6bc5a066cdd95bd6883bae4d8c14895851997ad77f",
+      "reader_lines": 48,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "PythagoreanPairColouringThresholds/fidelity.json",
+      "source_sha256": "b778d0ed6666f68456f565ce52e7b9706610539296c5d029477d917d3effac5f",
+      "source_lines": 267,
+      "reader_sha256": "5ef48e933d070fc97823bf94d4cbae3a2216437ca2fbf26ad1f8f4cbaf46696c",
+      "reader_lines": 208,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "PythagoreanPairColouringThresholds/receipt.json",
+      "source_sha256": "f070df88b74f140e0910fc7bfeb01484b15473b51d9800524bdece1e61af2e3b",
+      "source_lines": 39740,
+      "reader_sha256": "bd78758943d4851323fe294bbaf251e3612ffa26235bbe9fe2308e153613023d",
+      "reader_lines": 39623,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "56cec80f8d3df8d808944afe6a7837ee734056f58431e9aa67fee98fc0d4c801",
+      "source_lines": 42,
+      "reader_sha256": "625a436cf908bada0ff8c8414885b2e76dd2ebdcb3c41cbdfeb42d43ef4fa40b",
+      "reader_lines": 44,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "737b8c3cbc632e1ee918caf791d06f270f8391452b9c66b97376ab60ff1225d4",
+      "source_lines": 201,
+      "reader_sha256": "8ee110b10f31b4f754523298f079f5ae597abde43a60e54d50d25899fc15e20c",
+      "reader_lines": 201,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

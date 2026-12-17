@@ -1,0 +1,177 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.Colourable",
+      "type": "(ℕ → ℕ → Bool) → Finset ℕ → ℕ → Prop",
+      "value": "fun (edge : ℕ → ℕ → Bool) (vertices : Finset ℕ) (k : ℕ) =>\n  ∃ (colour : ↥vertices → Fin k), ∀ (x y : ↥vertices), edge ↑x ↑y = true → colour x ≠ colour y",
+      "value_typed": "fun (edge : ℕ → ℕ → Bool) (vertices : Finset ℕ) (k : ℕ) =>\n  ∃ (colour : ↥vertices → Fin k), ∀ (x y : ↥vertices), edge (↑x : ℕ) (↑y : ℕ) = true → colour x ≠ colour y"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.Threshold",
+      "type": "(ℕ → ℕ → Bool) → ℕ → ℕ → Prop",
+      "value": "fun (edge : ℕ → ℕ → Bool) (k n : ℕ) =>\n  (∀ m < n, PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page m) k) ∧\n    ¬PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page n) k"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.edgeCount",
+      "type": "(ℕ → ℕ → Bool) → Finset ℕ → ℕ",
+      "value": "fun (edge : ℕ → ℕ → Bool) (vertices : Finset ℕ) =>\n  {xy ∈ vertices.product vertices | xy.1 < xy.2 ∧ edge xy.1 xy.2 = true}.card"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.legCore",
+      "type": "Finset ℕ",
+      "value": "(have y :=\n    have y :=\n      have y :=\n        have y := [975, 1001, 1008, 1050, 1056, 1071, 1080];\n        900 :: 910 :: 924 :: 936 :: 945 :: 960 :: y;\n      have y := 800 :: 825 :: 840 :: 855 :: 880 :: 896 :: y;\n      720 :: 728 :: 756 :: 768 :: 770 :: 792 :: y;\n    have y :=\n      have y := 640 :: 660 :: 672 :: 693 :: 700 :: 702 :: 704 :: y;\n      576 :: 594 :: 595 :: 600 :: 624 :: 630 :: y;\n    have y := 520 :: 528 :: 532 :: 540 :: 560 :: 567 :: y;\n    455 :: 462 :: 468 :: 480 :: 495 :: 504 :: y;\n  have y :=\n    have y :=\n      have y := 405 :: 420 :: 429 :: 432 :: 440 :: 448 :: 450 :: y;\n      350 :: 352 :: 360 :: 384 :: 385 :: 396 :: y;\n    have y := 300 :: 308 :: 315 :: 320 :: 330 :: 336 :: y;\n    260 :: 264 :: 270 :: 273 :: 280 :: 288 :: y;\n  have y :=\n    have y := 216 :: 225 :: 228 :: 231 :: 240 :: 252 :: y;\n    180 :: 189 :: 192 :: 195 :: 198 :: 204 :: y;\n  have y := 153 :: 160 :: 165 :: 168 :: 171 :: 176 :: y;\n  95 :: 104 :: 108 :: 120 :: 140 :: 144 :: y).toFinset"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.legEdge",
+      "type": "ℕ → ℕ → Bool",
+      "value": "fun (x y : ℕ) => decide (0 < x ∧ 0 < y ∧ x ≠ y) && PythagoreanPairColouringThresholds.square (x ^ 2 + y ^ 2)"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.legStep",
+      "type": "ℕ → ℕ → ℕ → Prop",
+      "value": "fun (x y h : ℕ) => PythagoreanPairColouringThresholds.legEdge x y = true ∧ x ^ 2 + y ^ 2 = h ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.obstruction",
+      "type": "Finset ℕ",
+      "value": "{16, 20, 25, 36, 48, 60, 63, 65, 80, 84, 105}"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.page",
+      "type": "ℕ → Finset ℕ",
+      "value": "fun (n : ℕ) => Finset.Icc 1 n"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.pairCore",
+      "type": "Finset ℕ",
+      "value": "(have y :=\n    have y :=\n      have y :=\n        have y :=\n          have y := [500, 504, 505, 507, 510];\n          480 :: 481 :: 485 :: 493 :: 495 :: y;\n        have y := 445 :: 450 :: 455 :: 468 :: 476 :: y;\n        432 :: 435 :: 440 :: 442 :: 444 :: y;\n      have y :=\n        have y := 410 :: 416 :: 420 :: 425 :: 429 :: y;\n        385 :: 390 :: 396 :: 400 :: 408 :: y;\n      have y := 370 :: 375 :: 377 :: 378 :: 384 :: y;\n      357 :: 360 :: 364 :: 365 :: y;\n    have y :=\n      have y :=\n        have y := 340 :: 348 :: 350 :: 351 :: 352 :: y;\n        319 :: 320 :: 325 :: 330 :: 336 :: y;\n      have y := 305 :: 306 :: 308 :: 312 :: 315 :: y;\n      288 :: 290 :: 297 :: 300 :: y;\n    have y :=\n      have y := 270 :: 272 :: 273 :: 275 :: 280 :: y;\n      255 :: 260 :: 261 :: 264 :: 265 :: y;\n    have y := 232 :: 234 :: 240 :: 250 :: 252 :: y;\n    221 :: 224 :: 225 :: 231 :: y;\n  have y :=\n    have y :=\n      have y :=\n        have y := 205 :: 208 :: 210 :: 216 :: 220 :: y;\n        192 :: 195 :: 198 :: 200 :: 204 :: y;\n      have y := 176 :: 180 :: 185 :: 187 :: 189 :: y;\n      165 :: 168 :: 169 :: 170 :: 175 :: y;\n    have y :=\n      have y := 145 :: 150 :: 153 :: 156 :: 160 :: y;\n      132 :: 135 :: 136 :: 140 :: 144 :: y;\n    have y := 120 :: 125 :: 126 :: 128 :: 130 :: y;\n    112 :: 116 :: 117 :: 119 :: y;\n  have y :=\n    have y :=\n      have y := 100 :: 102 :: 104 :: 105 :: 108 :: y;\n      88 :: 90 :: 91 :: 96 :: 99 :: y;\n    have y := 78 :: 80 :: 84 :: 85 :: 87 :: y;\n    70 :: 72 :: 75 :: 77 :: y;\n  have y :=\n    have y := 56 :: 60 :: 63 :: 64 :: 65 :: y;\n    48 :: 50 :: 51 :: 52 :: 55 :: y;\n  have y := 39 :: 40 :: 42 :: 44 :: 45 :: y;\n  32 :: 33 :: 35 :: 36 :: y).toFinset"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.pairEdge",
+      "type": "ℕ → ℕ → Bool",
+      "value": "fun (x y : ℕ) =>\n  decide (0 < x ∧ 0 < y ∧ x ≠ y) &&\n    (PythagoreanPairColouringThresholds.square (x ^ 2 + y ^ 2) ||\n      PythagoreanPairColouringThresholds.square (max x y ^ 2 - min x y ^ 2))"
+    },
+    {
+      "kind": "def",
+      "name": "PythagoreanPairColouringThresholds.square",
+      "type": "ℕ → Bool",
+      "value": "fun (n : ℕ) => decide (n.sqrt ^ 2 = n)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PythagoreanPairColouringThresholds.pairEdge",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "PythagoreanPairColouringThresholds.square",
+      "details": [
+        "Nat.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PythagoreanPairColouringThresholds.colourable_page_mono",
+      "statement": "∀ (edge : ℕ → ℕ → Bool) (k m n : ℕ), PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page n) k → m ≤ n → PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page m) k",
+      "statement_sha256": "696e2809f5ffcf23337b0258ea8eacb8a8a533bd0bd34f637c84c1ef411dacb3"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.legEdge_div_four_or",
+      "statement": "∀ (x y : ℕ), PythagoreanPairColouringThresholds.legEdge x y = true → 4 ∣ x ∨ 4 ∣ y",
+      "statement_sha256": "db1244a260487b2f6dbd6e14e6cf2a57610e7e45d62364e8849d8775844dd250"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_colourable_lift_four",
+      "statement": "∀ (k M : ℕ), PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.legEdge (PythagoreanPairColouringThresholds.page M) k → PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.legEdge (PythagoreanPairColouringThresholds.page (4 * M + 3)) (k + 1)",
+      "statement_sha256": "1456024679139c42eb9ace5ae517c9c2e2059d7e748228b8cf3bb4e6af9a1a36"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_core_three",
+      "statement": "¬PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.legEdge PythagoreanPairColouringThresholds.legCore 3",
+      "statement_sha256": "ca08ec0d0241192df57c7423a3955d9b0565d6fd6faf8e5bbd5d317ebae68b98"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_five_cycle",
+      "statement": "[9, 12, 16, 30, 40].Nodup ∧ (∀ v ∈ [9, 12, 16, 30, 40], v ∈ PythagoreanPairColouringThresholds.page 40) ∧ PythagoreanPairColouringThresholds.legStep 9 12 15 ∧ PythagoreanPairColouringThresholds.legStep 12 16 20 ∧ PythagoreanPairColouringThresholds.legStep 16 30 34 ∧ PythagoreanPairColouringThresholds.legStep 30 40 50 ∧ PythagoreanPairColouringThresholds.legStep 40 9 41",
+      "statement_sha256": "33924638956555d005e74e817861053686a0491da0be450d44b3f989813e4f3b"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_four_up_to_10000",
+      "statement": "∀ m ≤ 10000, PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.legEdge (PythagoreanPairColouringThresholds.page m) 4",
+      "statement_sha256": "a33aa902acb87a938f043715e20cc1e865d36964b612922caa5d5fe89230a866"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_one",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.legEdge 1 4",
+      "statement_sha256": "e8e82389de69e5a4c5d7f2a3627777cd7a86515de1aef9cb26f7eff8eb75aab1"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_three",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.legEdge 3 1080",
+      "statement_sha256": "86e587b389b3daa2158cb50229939f442cd431c7e9eece998ab74d711b137e5e"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_threshold_scaling_four",
+      "statement": "∀ (k a b : ℕ), PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.legEdge k a → PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.legEdge (k + 1) b → 4 * a ≤ b",
+      "statement_sha256": "f51ce8d58ffeb55a489c6aca2ec3826d787d54ca8350a4e7a898b6ed08c73013"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.leg_two",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.legEdge 2 40",
+      "statement_sha256": "6f56bc46eb4fcf499053a157fa825d1c22756f72c86621dddc182457292bd370"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.obstruction_critical",
+      "statement": "PythagoreanPairColouringThresholds.edgeCount PythagoreanPairColouringThresholds.pairEdge PythagoreanPairColouringThresholds.obstruction = 20 ∧ ¬PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.pairEdge PythagoreanPairColouringThresholds.obstruction 3 ∧ ∀ v ∈ PythagoreanPairColouringThresholds.obstruction, PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.pairEdge (PythagoreanPairColouringThresholds.obstruction.erase v) 3",
+      "statement_sha256": "e7d048b4cb1a0b33fbea26cdf136990b7da4d62fb620309efab98414e940b923"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.pair_core_four",
+      "statement": "¬PythagoreanPairColouringThresholds.Colourable PythagoreanPairColouringThresholds.pairEdge PythagoreanPairColouringThresholds.pairCore 4",
+      "statement_sha256": "b85703d2dcec7b3540b67efde2622d52cfb5a292f4a267556eff5e0123b5e2d2"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.pair_four",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.pairEdge 4 510",
+      "statement_sha256": "7fc7a0a32e31471e2ab39833f9ee5ce499c6f5a9724e63679cec64176d7ba970"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.pair_one",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.pairEdge 1 4",
+      "statement_sha256": "573fcca925598173c8d02106c2e6825d8b107276f2a6059d6b9c2393062de114"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.pair_three",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.pairEdge 3 105",
+      "statement_sha256": "6f2b38270eb40e7234bb547bd428e4b1fe52cfd3e26be9b9ebb0029044000b84"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.pair_two",
+      "statement": "PythagoreanPairColouringThresholds.Threshold PythagoreanPairColouringThresholds.pairEdge 2 5",
+      "statement_sha256": "f50ab1aea19ceead900fa0b8a8797c606fddec6e038fc9c0ea7a77745b46dbc1"
+    },
+    {
+      "name": "PythagoreanPairColouringThresholds.threshold_succ_iff",
+      "statement": "∀ (edge : ℕ → ℕ → Bool) (k n : ℕ), PythagoreanPairColouringThresholds.Threshold edge k (n + 1) ↔ PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page n) k ∧ ¬PythagoreanPairColouringThresholds.Colourable edge (PythagoreanPairColouringThresholds.page (n + 1)) k",
+      "statement_sha256": "22e921839cefc57c5897184efef1fda0f06945a851704b5115cfe66d20e8b2b5"
+    }
+  ]
+}
