@@ -3,14 +3,6 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "a036615071b4f68365dce0ac0516232b4d86bb0d5192a0ca00306fb14b3afeeb",
-      "source_lines": 38,
-      "reader_sha256": "9e2b34860d48428899315a6bc5a066cdd95bd6883bae4d8c14895851997ad77f",
-      "reader_lines": 48,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "PythagoreanPairColouringThresholds/fidelity.json",
       "source_sha256": "b778d0ed6666f68456f565ce52e7b9706610539296c5d029477d917d3effac5f",
       "source_lines": 267,
@@ -38,7 +30,7 @@
       "path": "formalization.yaml",
       "source_sha256": "737b8c3cbc632e1ee918caf791d06f270f8391452b9c66b97376ab60ff1225d4",
       "source_lines": 201,
-      "reader_sha256": "8ee110b10f31b4f754523298f079f5ae597abde43a60e54d50d25899fc15e20c",
+      "reader_sha256": "1aba2cd9f036c3817804cba5c6443e258a7b9f182979d98db997424a0f39dcfa",
       "reader_lines": 201,
       "summary": "standalone reader metadata export"
     }
