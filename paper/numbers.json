@@ -1,0 +1,607 @@
+{
+  "checks": [
+    {
+      "detail": "Euclid and divisor generators agree identically at N=1500",
+      "name": "generators_euclid_eq_divisors_1500",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=4",
+      "name": "generators_brute_eq_4",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=5",
+      "name": "generators_brute_eq_5",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=40",
+      "name": "generators_brute_eq_40",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=105",
+      "name": "generators_brute_eq_105",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=510",
+      "name": "generators_brute_eq_510",
+      "ok": true
+    },
+    {
+      "detail": "Brute pairwise isqrt agrees with Euclid at N=1080",
+      "name": "generators_brute_eq_1080",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k1_edge_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p5_edge_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p5_unique_triangle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "all_thresholds_k4_free",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l40_triangle_free",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_k4_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "first_euler_brick_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l40_cap_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l39_six_primitives",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l39_forest_decomp",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l39_explicit_2col",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l40_five_cycle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_20_edges",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_exceed_105_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_80",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_105",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_force_84",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_conflict_80_84",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_vertex_critical",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ps_single_noncrit_edge",
+      "ok": true
+    },
+    {
+      "detail": "All 11 printed Table 3 deletion 3-colourings conflict-free",
+      "name": "table3_printed_deletions_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k154_invariants",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k99_invariants",
+      "ok": true
+    },
+    {
+      "detail": "P4-2.colouring.json: N=4, k=2, conflicts=0",
+      "name": "colouring_P4-2.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "P104-3.colouring.json: N=104, k=3, conflicts=0",
+      "name": "colouring_P104-3.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "P509-4.colouring.json: N=509, k=4, conflicts=0",
+      "name": "colouring_P509-4.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "L39-2.colouring.json: N=39, k=2, conflicts=0",
+      "name": "colouring_L39-2.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "L1079-3.colouring.json: N=1079, k=3, conflicts=0",
+      "name": "colouring_L1079-3.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "P640-5.colouring.json: N=640, k=5, conflicts=0",
+      "name": "colouring_P640-5.colouring.json",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "colouring_L4319_mod4_lift",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "colouring_L10000_lean",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_instant_witness_check",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "e_l10000": {
+      "auxiliary": false,
+      "key": "e_l10000",
+      "note": "Edges in L_10000",
+      "ratio": null,
+      "raw": "14474",
+      "tex": "14{,}474",
+      "word": "fourteen thousand four hundred seventy-four"
+    },
+    "e_l1079": {
+      "auxiliary": false,
+      "key": "e_l1079",
+      "note": "Edges in L_1079",
+      "ratio": null,
+      "raw": "1127",
+      "tex": "1127",
+      "word": "one thousand one hundred twenty-seven"
+    },
+    "e_l1080": {
+      "auxiliary": false,
+      "key": "e_l1080",
+      "note": "Edges in L_1080",
+      "ratio": null,
+      "raw": "1139",
+      "tex": "1139",
+      "word": "one thousand one hundred thirty-nine"
+    },
+    "e_l1080_cap": {
+      "auxiliary": false,
+      "key": "e_l1080_cap",
+      "note": "Edges in capped L_1080 (z <= 1080)",
+      "ratio": null,
+      "raw": "964",
+      "tex": "964",
+      "word": "nine hundred sixty-four"
+    },
+    "e_l1080_lost": {
+      "auxiliary": false,
+      "key": "e_l1080_lost",
+      "note": "Edges lost in L_1080 when capping z <= 1080",
+      "ratio": null,
+      "raw": "175",
+      "tex": "175",
+      "word": "one hundred seventy-five"
+    },
+    "e_l1500": {
+      "auxiliary": false,
+      "key": "e_l1500",
+      "note": "Edges in L_1500",
+      "ratio": null,
+      "raw": "1661",
+      "tex": "1661",
+      "word": "one thousand six hundred sixty-one"
+    },
+    "e_l39": {
+      "auxiliary": false,
+      "key": "e_l39",
+      "note": "Edges in L_39",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "e_l40": {
+      "auxiliary": false,
+      "key": "e_l40",
+      "note": "Edges in L_40",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "e_l4319": {
+      "auxiliary": false,
+      "key": "e_l4319",
+      "note": "Edges in L_4319",
+      "ratio": null,
+      "raw": "5596",
+      "tex": "5596",
+      "word": "five thousand five hundred ninety-six"
+    },
+    "e_p104": {
+      "auxiliary": false,
+      "key": "e_p104",
+      "note": "Edges in P_104",
+      "ratio": null,
+      "raw": "174",
+      "tex": "174",
+      "word": "one hundred seventy-four"
+    },
+    "e_p105": {
+      "auxiliary": false,
+      "key": "e_p105",
+      "note": "Edges in P_105",
+      "ratio": null,
+      "raw": "180",
+      "tex": "180",
+      "word": "one hundred eighty"
+    },
+    "e_p105_cap": {
+      "auxiliary": false,
+      "key": "e_p105_cap",
+      "note": "Edges in capped P_105 (z <= 105)",
+      "ratio": null,
+      "raw": "168",
+      "tex": "168",
+      "word": "one hundred sixty-eight"
+    },
+    "e_p1500": {
+      "auxiliary": false,
+      "key": "e_p1500",
+      "note": "Edges in P_1500",
+      "ratio": null,
+      "raw": "4503",
+      "tex": "4503",
+      "word": "four thousand five hundred three"
+    },
+    "e_p509": {
+      "auxiliary": false,
+      "key": "e_p509",
+      "note": "Edges in P_509",
+      "ratio": null,
+      "raw": "1254",
+      "tex": "1254",
+      "word": "one thousand two hundred fifty-four"
+    },
+    "e_p510": {
+      "auxiliary": false,
+      "key": "e_p510",
+      "note": "Edges in P_510",
+      "ratio": null,
+      "raw": "1264",
+      "tex": "1264",
+      "word": "one thousand two hundred sixty-four"
+    },
+    "e_p510_cap": {
+      "auxiliary": false,
+      "key": "e_p510_cap",
+      "note": "Edges in capped P_510 (z <= 510)",
+      "ratio": null,
+      "raw": "1191",
+      "tex": "1191",
+      "word": "one thousand one hundred ninety-one"
+    },
+    "e_p510_lost": {
+      "auxiliary": false,
+      "key": "e_p510_lost",
+      "note": "Edges lost in P_510 when capping z <= 510",
+      "ratio": null,
+      "raw": "73",
+      "tex": "73",
+      "word": "seventy-three"
+    },
+    "e_p640": {
+      "auxiliary": false,
+      "key": "e_p640",
+      "note": "Edges in P_640",
+      "ratio": null,
+      "raw": "1653",
+      "tex": "1653",
+      "word": "one thousand six hundred fifty-three"
+    },
+    "first_eb_a": {
+      "auxiliary": false,
+      "key": "first_eb_a",
+      "note": "First edge of smallest Euler brick",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "first_eb_b": {
+      "auxiliary": false,
+      "key": "first_eb_b",
+      "note": "Second edge of smallest Euler brick",
+      "ratio": null,
+      "raw": "117",
+      "tex": "117",
+      "word": "one hundred seventeen"
+    },
+    "first_eb_c": {
+      "auxiliary": false,
+      "key": "first_eb_c",
+      "note": "Third edge of smallest Euler brick",
+      "ratio": null,
+      "raw": "240",
+      "tex": "240",
+      "word": "two hundred forty"
+    },
+    "first_k4_a": {
+      "auxiliary": false,
+      "key": "first_k4_a",
+      "note": "First vertex of smallest K_4 in P",
+      "ratio": null,
+      "raw": "360",
+      "tex": "360",
+      "word": "three hundred sixty"
+    },
+    "first_k4_b": {
+      "auxiliary": false,
+      "key": "first_k4_b",
+      "note": "Second vertex of smallest K_4 in P",
+      "ratio": null,
+      "raw": "480",
+      "tex": "480",
+      "word": "four hundred eighty"
+    },
+    "first_k4_c": {
+      "auxiliary": false,
+      "key": "first_k4_c",
+      "note": "Third vertex of smallest K_4 in P",
+      "ratio": null,
+      "raw": "481",
+      "tex": "481",
+      "word": "four hundred eighty-one"
+    },
+    "first_k4_n": {
+      "auxiliary": false,
+      "key": "first_k4_n",
+      "note": "Smallest N with K_4 in P_N",
+      "ratio": null,
+      "raw": "600",
+      "tex": "600",
+      "word": "six hundred"
+    },
+    "k154_dmax": {
+      "auxiliary": false,
+      "key": "k154_dmax",
+      "note": "Max degree of P[K_154]",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "k154_dmean": {
+      "auxiliary": false,
+      "key": "k154_dmean",
+      "note": "Mean degree of P[K_154]",
+      "ratio": null,
+      "raw": "8.55",
+      "tex": "8.55",
+      "word": null
+    },
+    "k154_e": {
+      "auxiliary": false,
+      "key": "k154_e",
+      "note": "Edges in P[K_154]",
+      "ratio": null,
+      "raw": "658",
+      "tex": "658",
+      "word": "six hundred fifty-eight"
+    },
+    "k154_tri": {
+      "auxiliary": false,
+      "key": "k154_tri",
+      "note": "Triangles in P[K_154]",
+      "ratio": null,
+      "raw": "204",
+      "tex": "204",
+      "word": "two hundred four"
+    },
+    "k99_dmean": {
+      "auxiliary": false,
+      "key": "k99_dmean",
+      "note": "Mean degree of L[K_99]",
+      "ratio": null,
+      "raw": "4.75",
+      "tex": "4.75",
+      "word": null
+    },
+    "k99_e": {
+      "auxiliary": false,
+      "key": "k99_e",
+      "note": "Edges in L[K_99]",
+      "ratio": null,
+      "raw": "235",
+      "tex": "235",
+      "word": "two hundred thirty-five"
+    },
+    "l39_col0_cnt": {
+      "auxiliary": false,
+      "key": "l39_col0_cnt",
+      "note": "Colour-0 vertices in explicit L_39 2-colouring",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "l39_iso": {
+      "auxiliary": false,
+      "key": "l39_iso",
+      "note": "Isolated vertices in L_39",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "mod4_bound_m4": {
+      "auxiliary": false,
+      "key": "mod4_bound_m4",
+      "note": "Mod-4 scaling bound 4 * M_3",
+      "ratio": null,
+      "raw": "4320",
+      "tex": "4320",
+      "word": "four thousand three hundred twenty"
+    },
+    "n_p640": {
+      "auxiliary": false,
+      "key": "n_p640",
+      "note": "Explicit 5-colouring range for P_N",
+      "ratio": null,
+      "raw": "640",
+      "tex": "640",
+      "word": "six hundred forty"
+    },
+    "ps_crit_edges": {
+      "auxiliary": false,
+      "key": "ps_crit_edges",
+      "note": "Critical edges in P[S]",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "ps_nonedges": {
+      "auxiliary": false,
+      "key": "ps_nonedges",
+      "note": "Non-edges in P[S]",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "ps_pairs": {
+      "auxiliary": false,
+      "key": "ps_pairs",
+      "note": "Total unordered pairs in 11-vertex S",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "tri_l1080": {
+      "auxiliary": false,
+      "key": "tri_l1080",
+      "note": "Triangles in L_1080",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "tri_p105": {
+      "auxiliary": false,
+      "key": "tri_p105",
+      "note": "Triangles in P_105",
+      "ratio": null,
+      "raw": "62",
+      "tex": "62",
+      "word": "sixty-two"
+    },
+    "tri_p510": {
+      "auxiliary": false,
+      "key": "tri_p510",
+      "note": "Triangles in P_510",
+      "ratio": null,
+      "raw": "440",
+      "tex": "440",
+      "word": "four hundred forty"
+    },
+    "vars_p510": {
+      "auxiliary": false,
+      "key": "vars_p510",
+      "note": "CNF vertex-colour variable count 510 x 4",
+      "ratio": null,
+      "raw": "2040",
+      "tex": "2040",
+      "word": "two thousand forty"
+    }
+  }
+}
