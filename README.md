@@ -36,6 +36,9 @@ lake build
 - **R. Xiao**, *"Pythagorean pairs in boxes of prime powers"* (`https://arxiv.org/abs/2610.11965`, `arXiv:2610.11965v2`, 2026) — Background source (arXiv record and abstract verified; no numbered internal statement cited). Companion upper bound `f(N) << N^N (log log N)^(-1/1296)` on leg-pair-free subsets of multiplicative prime-power boxes.
 - **N. Frantzikinakis, O. Klurman, and J. Moreira**, *"Partition regularity of generalized Pythagorean pairs"* (`https://arxiv.org/abs/2407.08360`, `arXiv:2407.08360v3`, 2024) — Background source (arXiv record and abstract verified; no numbered internal statement cited). Extends infinitary partition regularity to generalized homogeneous quadratic equations `a x^2 + b y^2 = c z^2`.
 - **J. Cooper and R. Overstreet**, *"Coloring so that no Pythagorean Triple is Monochromatic"* (`https://arxiv.org/abs/1505.02222`, `arXiv:1505.02222v1`, 2015) — Background source (arXiv record and abstract verified; no numbered internal statement cited). Computational SAT study finding a 2-colouring of `{1, ..., 7664}` avoiding monochromatic Pythagorean triples.
+- **J. Cooper, C. Poirel** (2008), *"Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property"* ([arXiv:0809.3478](https://arxiv.org/abs/0809.3478))
+- **J. Leng** (2026), *"A new proof of two-color partition regularity of Pythagorean triples"* ([arXiv:2609.34676](https://arxiv.org/abs/2609.34676))
+- **W. J. Wesley** (2026), *"An elementary proof of the 2-regularity of Pythagorean triples"* ([arXiv:2609.39063](https://arxiv.org/abs/2609.39063))
 
 ## Provenance and Review Status
 

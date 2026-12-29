@@ -130,6 +130,34 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background source (arXiv record and abstract verified; no numbered internal statement cited). Computational SAT study finding a 2-colouring of {1, ..., 7664} avoiding monochromatic Pythagorean triples."
+  - title: "Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property"
+    authors:
+      - "J. Cooper"
+      - "C. Poirel"
+    id: "https://arxiv.org/abs/0809.3478"
+    type: paper
+    location: "https://arxiv.org/abs/0809.3478"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background reference from companion paper: J. Cooper and C. Poirel, Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property, preprint (2008). https://arxiv.org/abs/0809.3478."
+  - title: "A new proof of two-color partition regularity of Pythagorean triples"
+    authors:
+      - "J. Leng"
+    id: "https://arxiv.org/abs/2609.34676"
+    type: paper
+    location: "https://arxiv.org/abs/2609.34676"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background reference from companion paper: J. Leng, A new proof of two-color partition regularity of Pythagorean triples, preprint (2026). https://arxiv.org/abs/2609.34676."
+  - title: "An elementary proof of the 2-regularity of Pythagorean triples"
+    authors:
+      - "W. J. Wesley"
+    id: "https://arxiv.org/abs/2609.39063"
+    type: paper
+    location: "https://arxiv.org/abs/2609.39063"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background reference from companion paper: W. J. Wesley, An elementary proof of the 2-regularity of Pythagorean triples, preprint (2026). https://arxiv.org/abs/2609.39063."
 
 related_formalizations: []
 
