@@ -2,9 +2,9 @@
 'Exact finite colouring thresholds for Pythagorean pairs and leg pairs'.
 
 Pure Python standard library only. Deterministic integer/set verification of:
-  1. Exact equivalence of three independent edge generators (pairwise isqrt,
-     bounded Euclid parametrization, and divisor factorizations of x^2) for
-     both P_N and L_N up to N = 1500.
+  1. Edge generators for both P_N and L_N: bounded Euclid parametrization
+     and divisor factorizations of x^2 agree at N = 1500, and pairwise isqrt
+     agrees with them at N = 4, 5, 40, 105, 510 and 1080.
   2. Edge counts, triangle counts, K_4 counts, capped third-side losses,
      first K_4 in P (N = 600), and first Euler brick in L (N = 240).
   3. Hand-proof witnesses: P_4/P_5, L_39 forest decomposition and L_40 5-cycle,
@@ -257,7 +257,7 @@ def is_3_colourable(verts: list[int], es: list[tuple[int, int]]) -> bool:
 def main() -> None:
     em = Emitter()
 
-    # 1. Three-generator equivalence up to N = 1500
+    # 1. Euclid = divisors at N = 1500; brute isqrt at six endpoints
     p1500 = edges_euclid(1500, "P")
     l1500 = edges_euclid(1500, "L")
 
