@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Pythagorean Pair Colouring Thresholds"
+  name: "Colouring thresholds for Pythagorean pair graphs"
   description: "Lean 4 + Mathlib formalization of finite colouring thresholds, lower bounds, monotonicity, and mod-4 scaling for Pythagorean-pair graphs (N_1 = 4, N_2 = 5, N_3 = 105, N_4 = 510, 11-vertex 3-uncolourable vertex-critical obstruction, 154-vertex 4-uncolourable core) and leg-pair graphs (M_1 = 4, M_2 = 40, M_3 = 1080, 5-cycle witness in L_40, 99-vertex 3-uncolourable core, 4-colourability of L_m for m <= 10000, mod-4 independent set, lifting L_M to L_{4M+3}, and M_{k+1} >= 4 M_k): 17 compared declarations (11 main theorems, 1 closed 5-cycle arithmetic witness, 5 supporting lemmas) across 26,919 audited declarations (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/pythagorean-pair-colouring-thresholds"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C15", "05D10", "11D09"]
 
 sources:
-  - title: "Pythagorean Pair Colouring Thresholds"
+  - title: "Colouring thresholds for Pythagorean pair graphs"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25373202"
@@ -130,34 +130,37 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background source (arXiv record and abstract verified; no numbered internal statement cited). Computational SAT study finding a 2-colouring of {1, ..., 7664} avoiding monochromatic Pythagorean triples."
+  - title: "A new proof of two-color partition regularity of Pythagorean triples"
+    authors:
+      - "J. Leng"
+    id: "https://arxiv.org/abs/2609.34676"
+    type: paper
+    location: "arXiv:2609.34676 (2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Abstract read; named in the companion paper as related work.
+  - title: "An elementary proof of the 2-regularity of Pythagorean triples"
+    authors:
+      - "W. J. Wesley"
+    id: "https://arxiv.org/abs/2609.39063"
+    type: paper
+    location: "arXiv:2609.39063 (2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Abstract read; named in the companion paper as related work.
   - title: "Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property"
     authors:
       - "J. Cooper"
       - "C. Poirel"
     id: "https://arxiv.org/abs/0809.3478"
     type: paper
-    location: "https://arxiv.org/abs/0809.3478"
+    location: "arXiv:0809.3478 (2008)"
     relationship: background
-    author_endorsement: not-contacted
-    note: "Background reference from companion paper: J. Cooper and C. Poirel, Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property, preprint (2008). https://arxiv.org/abs/0809.3478."
-  - title: "A new proof of two-color partition regularity of Pythagorean triples"
-    authors:
-      - "J. Leng"
-    id: "https://arxiv.org/abs/2609.34676"
-    type: paper
-    location: "https://arxiv.org/abs/2609.34676"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Background reference from companion paper: J. Leng, A new proof of two-color partition regularity of Pythagorean triples, preprint (2026). https://arxiv.org/abs/2609.34676."
-  - title: "An elementary proof of the 2-regularity of Pythagorean triples"
-    authors:
-      - "W. J. Wesley"
-    id: "https://arxiv.org/abs/2609.39063"
-    type: paper
-    location: "https://arxiv.org/abs/2609.39063"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Background reference from companion paper: W. J. Wesley, An elementary proof of the 2-regularity of Pythagorean triples, preprint (2026). https://arxiv.org/abs/2609.39063."
+    author_endorsement: n/a
+    note: >-
+      Abstract read; named in the companion paper as related work.
 
 related_formalizations: []
 
@@ -172,14 +175,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification has not yet been run and happens only in the Palomar submission pipeline after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None."

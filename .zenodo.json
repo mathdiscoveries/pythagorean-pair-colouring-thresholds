@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Pythagorean Pair Colouring Thresholds",
+  "title": "Colouring thresholds for Pythagorean pair graphs",
   "description": "Lean 4 + Mathlib formalization of 17 compared declarations (11 main theorems, 1 closed 5-cycle arithmetic witness, and 5 supporting lemmas) across 26,919 audited declarations covering Pythagorean-pair thresholds N_1..N_4 = 4, 5, 105, 510, leg-pair thresholds M_1..M_3 = 4, 40, 1080, proper 4-colourability of L_m for all m <= 10000, explicit small obstructions, uncolourable induced cores, page monotonicity, boundary characterization, and mod-4 leg-pair lifting and threshold scaling M_{k+1} >= 4 M_k (zero sorry, zero native_decide, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/pythagorean-pair-colouring-thresholds",
   "upload_type": "software",
   "access_right": "open",
@@ -47,6 +47,51 @@
       "identifier": "https://doi.org/10.1007/s10817-018-9490-4",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.20311",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://demonstrations.wolfram.com/PythagoreanGraphs/",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://zbmath.org/6411910",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.11965",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2407.08360",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1505.02222",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.34676",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.39063",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0809.3478",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."
